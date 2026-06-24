@@ -1,0 +1,24 @@
+# Büyük medya ve üretilen çıktılar
+*.mov
+*.mp4
+*.m4a
+*.mp3
+*.wav
+*.aac
+
+# Transkript çıktıları
+*.dakika.md
+*.dakika.txt
+*.srt
+*.vtt
+*.json
+*.txt
+!README.txt
+
+# Modeller (proje dışında ~/.cache/transcribe altında tutulur; yine de güvence)
+*.bin
+
+# macOS / Python
+.DS_Store
+__pycache__/
+*.pyc
